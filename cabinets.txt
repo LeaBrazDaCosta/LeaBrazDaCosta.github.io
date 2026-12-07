@@ -1,4 +1,4 @@
-# ville | adresse | jours | horaires | lien Doctolib
-Rueil-Malmaison | 11 Ter  Rue Jean Edeline | Samedi après-midi | 17h – 20h | https://www.doctolib.fr/osteopathe/rueil-malmaison/elodie-martins-nanterre
-Suresnes | 21 Avenue Georges Pompidou | Mercredi soir, Jeudi après-midi | 9h – 20h | https://www.doctolib.fr/osteopathe/suresnes/stephanie-durillon
-Suresnes | 20 Rue Salomon de Rothschild | Remplacement ponctuel | 15h – 20h | https://www.doctolib.fr/osteopathe/suresnes/isabelle-drobinsky-stoppa
+# ville | rempla | adresse | jours | horaires | lien Doctolib
+Rueil-Malmaison | Elodie Martins | 11 Ter  Rue Jean Edeline | Samedi après-midi | 17h – 20h | https://www.doctolib.fr/osteopathe/rueil-malmaison/elodie-martins-nanterre
+Suresnes | Stéphanie Durillon | 21 Avenue Georges Pompidou | Mercredi soir, Jeudi après-midi | 9h – 20h | https://www.doctolib.fr/osteopathe/suresnes/stephanie-durillon
+Suresnes | Isabelle Drobinsky-Stoppa | 20 Rue Salomon de Rothschild | Remplacement ponctuel | 15h – 20h | https://www.doctolib.fr/osteopathe/suresnes/isabelle-drobinsky-stoppa

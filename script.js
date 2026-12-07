@@ -12,7 +12,7 @@ async function chargerCabinets() {
                 .filter(l => l && !l.startsWith("#"));
 
             lignes.forEach(ligne => {
-                const [ville, adresse, jours, horaires, lien] =
+                const [ville, rempla, adresse, jours, horaires, lien] =
                     ligne.split("|").map(p => p.trim());
                 // const [ville, adresse, jours, lien] =
                 //     ligne.split("|").map(p => p.trim());
@@ -26,8 +26,18 @@ async function chargerCabinets() {
                 const blocAdresse = document.createElement("div");
                 blocAdresse.className = "cabinet-adresse";
                 const strong = document.createElement("strong");
+                // strong.textContent = ville;
+                // blocAdresse.append(strong, adresse);
                 strong.textContent = ville;
-                blocAdresse.append(strong, adresse);
+                blocAdresse.append(strong);
+
+                if (rempla) {
+                    const personne = document.createElement("span");
+                    personne.textContent = `(${rempla})`;
+                    blocAdresse.append(personne);
+                }
+
+blocAdresse.append(document.createElement("br"), adresse);
 
                 // Horaires
                 const blocHoraires = document.createElement("div");
